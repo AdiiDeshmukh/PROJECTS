@@ -19,7 +19,6 @@
 
 <br/>
 
-**🌐 Live preview:** [Open KOPPEE](https://01a274de-8f1e-7fe0-a08c-d7373019dcc1.arena.site/)
 
 <br/>
 
